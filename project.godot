@@ -13,6 +13,10 @@ config_version=5
 config/name="Static Depths Copy"
 run/main_scene="uid://dqpply2ghbuiq"
 config/features=PackedStringArray("4.8", "Mobile")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/stretch_mode=4
+boot_splash/use_filter=false
+boot_splash/image="uid://b4oji0ct3hivr"
 config/icon="res://assets/textures/icon.svg"
 
 [autoload]
@@ -25,7 +29,7 @@ window/size/viewport_width=384
 window/size/viewport_height=216
 window/size/window_width_override=1152
 window/size/window_height_override=648
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 
 [editor_plugins]
 
@@ -319,4 +323,5 @@ textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
 lights_and_shadows/multi_bounce_occlusion/enabled=true
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
 2d/snap/snap_2d_transforms_to_pixel=true

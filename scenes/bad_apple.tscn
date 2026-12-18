@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://d2ehvcb6wpplu"]
+
+[ext_resource type="Script" uid="uid://dt6h58dxlqxst" path="res://scripts/bad_apple.gd" id="1_o4iqj"]
+[ext_resource type="Material" uid="uid://bm53f6xpsfu8u" path="res://assets/materials/still_noise.tres" id="2_tkoya"]
+[ext_resource type="Shader" uid="uid://d1p2scmjnk3q0" path="res://assets/materials/key.gdshader" id="3_tkoya"]
+[ext_resource type="VideoStream" uid="uid://la1nte3vggol" path="res://assets/bad_apple.ogv" id="4_7gwjg"]
+[ext_resource type="Material" uid="uid://6701xcjqneis" path="res://assets/materials/changing_noise.tres" id="5_7gwjg"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_ajmj4"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nilo2"]
+shader = ExtResource("3_tkoya")
+shader_parameter/key_color = Color(1, 1, 1, 1)
+shader_parameter/similarity = 0.15
+shader_parameter/smoothness = 0.08
+
+[node name="BadApple" type="Control" unique_id=1598262648]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o4iqj")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1028261394]
+material = ExtResource("2_tkoya")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("ViewportTexture_ajmj4")
+expand_mode = 5
+stretch_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1699183359]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(480, 360)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=2033018347]
+material = SubResource("ShaderMaterial_nilo2")
+anchors_preset = -1
+anchor_right = 0.744
+anchor_bottom = 0.42900002
+offset_top = 8.0
+offset_right = 99.07199
+offset_bottom = 148.35199
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("4_7gwjg")
+autoplay = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1086953906]
+z_index = -1
+material = ExtResource("5_7gwjg")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

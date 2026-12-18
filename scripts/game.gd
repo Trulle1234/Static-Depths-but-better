@@ -5,6 +5,10 @@ const STILL_NOISE = preload("uid://bm53f6xpsfu8u")
 
 var noise_tween: Tween
 
+var typed_buffer = ""
+
+var current_level = 0
+
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("color"):
 		CHANGING_NOISE.set_shader_parameter("color", not CHANGING_NOISE.get_shader_parameter("color"))
@@ -15,6 +19,19 @@ func _input(event: InputEvent) -> void:
 	elif event.is_action_pressed("on"):
 		CHANGING_NOISE.set_shader_parameter("on", not CHANGING_NOISE.get_shader_parameter("on"))
 		STILL_NOISE.set_shader_parameter("on", not STILL_NOISE.get_shader_parameter("on"))
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	if event.pressed and not event.echo:
+		if event.unicode > 0:
+			var character = char(event.unicode).to_lower()
+			typed_buffer += character
+			
+			if typed_buffer.length() > 64:
+				typed_buffer = typed_buffer.right(64)
+			
+			if typed_buffer.ends_with("apple".to_lower()) and current_level > 0:
+				typed_buffer = ""
+				get_tree().change_scene_to_file("uid://d2ehvcb6wpplu") # bad apple
 
 func replay() -> void:
 	get_tree().reload_current_scene()
