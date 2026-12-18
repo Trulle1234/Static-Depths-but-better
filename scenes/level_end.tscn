@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://daf522ssbuemw"]
+
+[ext_resource type="Script" uid="uid://dv5uh4k5c1622" path="res://scripts/level_end.gd" id="1_jgevt"]
+[ext_resource type="Material" uid="uid://dpvmmjijjy1xo" path="res://assets/materials/slow_noise.tres" id="2_8dmmi"]
+[ext_resource type="Texture2D" uid="uid://cah5setd8k8tt" path="res://assets/textures/flag.png" id="2_jgevt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m2wtj"]
+radius = 16.03122
+
+[node name="LevelEnd" type="Area2D" unique_id=1332000559]
+z_index = 1
+collision_layer = 2
+script = ExtResource("1_jgevt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1676991340]
+position = Vector2(19, 22)
+shape = SubResource("CircleShape2D_m2wtj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1337138012]
+material = ExtResource("2_8dmmi")
+texture = ExtResource("2_jgevt")
+centered = false
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

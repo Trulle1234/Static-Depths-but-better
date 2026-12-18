@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dpvmmjijjy1xo"]
+
+[ext_resource type="Shader" uid="uid://bt1nqe0vehm75" path="res://assets/materials/noise.gdshader" id="1_0uyuh"]
+
+[resource]
+shader = ExtResource("1_0uyuh")
+shader_parameter/fps = 2.000000095
+shader_parameter/seed = 37
+shader_parameter/pixel_size = 1.0
+shader_parameter/color = true
+shader_parameter/on = false

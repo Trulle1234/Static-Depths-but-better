@@ -103,6 +103,7 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_flqon")
 text = "Play"
 
 [node name="Warning" type="ColorRect" parent="." unique_id=195399668]
+visible = false
 z_index = 99
 layout_mode = 1
 anchors_preset = 15
@@ -151,6 +152,7 @@ theme_override_font_sizes/font_size = 8
 theme_override_styles/normal = SubResource("StyleBoxFlat_rtw2f")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rtw2f")
 theme_override_styles/hover = SubResource("StyleBoxFlat_5pajh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_rtw2f")
 text = "I understand & wish  to continue"
 
 [node name="ExitButton" type="Button" parent="Warning/VBoxContainer" unique_id=1976038403]
@@ -163,6 +165,7 @@ theme_override_font_sizes/font_size = 12
 theme_override_styles/normal = SubResource("StyleBoxFlat_rtw2f")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rtw2f")
 theme_override_styles/hover = SubResource("StyleBoxFlat_5pajh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_rtw2f")
 text = "Exit game"
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
