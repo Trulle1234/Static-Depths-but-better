@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwswxffgmg77y"
-path="res://.godot/imported/turtle.png-1e7163e00953c5c0e224719995a3f97d.ctex"
+uid="uid://cvd6lp8a54naj"
+path="res://.godot/imported/triangles.png-66d21b01db46f2f4ec633e882931a23a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://turtle.png"
-dest_files=["res://.godot/imported/turtle.png-1e7163e00953c5c0e224719995a3f97d.ctex"]
+source_file="res://assets/textures/triangles.png"
+dest_files=["res://.godot/imported/triangles.png-66d21b01db46f2f4ec633e882931a23a.ctex"]
 
 [params]
 

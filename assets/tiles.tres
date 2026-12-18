@@ -1,7 +1,7 @@
 [gd_resource type="TileSet" format=3 uid="uid://dqx4ga4jbcvj2"]
 
-[ext_resource type="Texture2D" uid="uid://cu15blmk4o15l" path="res://square.png" id="1_bt0c5"]
-[ext_resource type="Texture2D" uid="uid://cvd6lp8a54naj" path="res://triangles.png" id="2_5tqp5"]
+[ext_resource type="Texture2D" uid="uid://cu15blmk4o15l" path="res://assets/textures/square.png" id="1_bt0c5"]
+[ext_resource type="Texture2D" uid="uid://cvd6lp8a54naj" path="res://assets/textures/triangles.png" id="2_5tqp5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1h5nx"]
 texture = ExtResource("1_bt0c5")

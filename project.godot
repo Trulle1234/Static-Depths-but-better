@@ -13,7 +13,7 @@ config_version=5
 config/name="Static Depths Copy"
 run/main_scene="uid://odwxflady45t"
 config/features=PackedStringArray("4.8", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://assets/textures/icon.svg"
 
 [display]
 
