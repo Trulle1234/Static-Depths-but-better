@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://crcrsgf3jn6q6"]
+
+[ext_resource type="Script" uid="uid://d0w7sm738v2lg" path="res://player.gd" id="1_i3pqv"]
+[ext_resource type="Material" uid="uid://bm53f6xpsfu8u" path="res://still_noise.tres" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://bwswxffgmg77y" path="res://turtle.png" id="2_onrkg"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1654640467]
+script = ExtResource("1_i3pqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1700905474]
+material = ExtResource("1_onrkg")
+texture = ExtResource("2_onrkg")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1915855516]
+polygon = PackedVector2Array(1, 39, 33.30517, 39, 40, 37, 56, 20, 61, 11, 56, 3, 34, 8, 18, 14, 2, 34)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1439291638]
+position = Vector2(51, 7)
