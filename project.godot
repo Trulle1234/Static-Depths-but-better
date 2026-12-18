@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Static Depths Copy"
-run/main_scene="uid://odwxflady45t"
+run/main_scene="uid://dqpply2ghbuiq"
 config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://assets/textures/icon.svg"
+
+[autoload]
+
+Game="*uid://br5b0nyh3a102"
 
 [display]
 
