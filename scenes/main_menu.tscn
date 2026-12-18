@@ -93,6 +93,8 @@ offset_bottom = 51.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_bqqt6")
 theme_override_font_sizes/font_size = 34
 theme_override_styles/normal = SubResource("StyleBoxFlat_oa1go")
@@ -101,6 +103,7 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_flqon")
 text = "Play"
 
 [node name="Warning" type="ColorRect" parent="." unique_id=195399668]
+visible = false
 z_index = 99
 layout_mode = 1
 anchors_preset = 15
@@ -128,6 +131,7 @@ alignment = 1
 
 [node name="Label" type="Label" parent="Warning/VBoxContainer" unique_id=39914375]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_bqqt6")
 theme_override_font_sizes/font_size = 10
 text = "SEVERE PHOTOSENSITIVITY WARNING
@@ -140,6 +144,9 @@ to flashing lights!"
 
 [node name="ContinueButton" type="Button" parent="Warning/VBoxContainer" unique_id=1031855819]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_bqqt6")
 theme_override_font_sizes/font_size = 8
 theme_override_styles/normal = SubResource("StyleBoxFlat_rtw2f")
@@ -149,6 +156,9 @@ text = "I understand & wish  to continue"
 
 [node name="ExitButton" type="Button" parent="Warning/VBoxContainer" unique_id=1976038403]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_bqqt6")
 theme_override_font_sizes/font_size = 12
 theme_override_styles/normal = SubResource("StyleBoxFlat_rtw2f")

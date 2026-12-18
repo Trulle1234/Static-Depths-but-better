@@ -36,13 +36,13 @@ void vertex() {
 void fragment() {
 	vec2 cell = floor(local_pos / pixel_size);
 	vec2 center = (cell + 0.5) * pixel_size;
-
+	
 	mat2 pos_mat = mat2(dFdx(local_pos), dFdy(local_pos));
 	mat2 uv_mat = mat2(dFdx(UV), dFdy(UV));
 	vec2 pixel_uv = UV + uv_mat * inverse(pos_mat) * (center - local_pos);
-
+	
 	float alpha = texture(TEXTURE, pixel_uv).a;
-
+	
 	if (alpha < 0.5) {
 		discard;
 	}

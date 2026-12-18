@@ -18,3 +18,11 @@ polygon = PackedVector2Array(1, 39, 33.30517, 39, 40, 37, 56, 20, 61, 11, 56, 3,
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1439291638]
 position = Vector2(51, 7)
+
+[node name="CoyoteTimer" type="Timer" parent="." unique_id=508436871]
+wait_time = 0.11
+one_shot = true
+
+[node name="JumpBufferTimer" type="Timer" parent="." unique_id=1839516697]
+wait_time = 0.12
+one_shot = true

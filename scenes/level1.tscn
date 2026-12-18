@@ -20,7 +20,7 @@ offset_right = 1336.0
 offset_bottom = 729.0
 
 [node name="Player" parent="." unique_id=1654640467 instance=ExtResource("3_bbk5w")]
-position = Vector2(10, 138)
+position = Vector2(11, 145)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=140782587]
 material = ExtResource("4_conm7")
