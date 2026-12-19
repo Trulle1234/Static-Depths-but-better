@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
-@onready var collision_polygon_2d: CollisionPolygon2D = $CollisionPolygon2D
 
 @onready var coyote_timer: Timer = $CoyoteTimer
 @onready var jump_buffer_timer: Timer = $JumpBufferTimer
