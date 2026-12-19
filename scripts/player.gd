@@ -6,7 +6,7 @@ extends CharacterBody2D
 @onready var coyote_timer: Timer = $CoyoteTimer
 @onready var jump_buffer_timer: Timer = $JumpBufferTimer
 
-@onready var score_label: Label = $Camera2D/Control/ScoreLabel
+@onready var score_label: Label = $Control/ScoreLabel
 
 var facing_left = false
 
@@ -16,16 +16,16 @@ var speed = 150
 var jump_velocity = -200
 var gravity_mult = 0.4
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	score_label.text = str(Game.score)
 
 func _physics_process(delta: float) -> void:
 	var direction = Input.get_axis("left", "right")
 	velocity.x = direction * speed
 	
-	if direction and facing_left != (direction < 0): # broken looks not right at all
+	if direction:
 		facing_left = direction < 0
-		transform.x *= -1
+	sprite_2d.flip_h = facing_left
 	
 	if is_on_floor():
 		coyote_time_active = false

@@ -5,23 +5,36 @@
 [ext_resource type="Texture2D" uid="uid://bwswxffgmg77y" path="res://assets/textures/turtle.png" id="3_qlg0r"]
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="4_dqkch"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dqkch"]
+radius = 16.0
+height = 40.0
+
 [node name="Player" type="CharacterBody2D" unique_id=1654640467]
 collision_mask = 3
 script = ExtResource("1_qhqgy")
 
+[node name="Node2D" type="Node2D" parent="." unique_id=1958661770]
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1700905474]
 material = ExtResource("2_dqkch")
-position = Vector2(-30.599998, -22.2)
 texture = ExtResource("3_qlg0r")
-centered = false
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1915855516]
+visible = false
 position = Vector2(-30.599998, -22.2)
 polygon = PackedVector2Array(1, 39, 33.30517, 39, 40, 37, 56, 20, 59, 11, 54, 3, 34, 8, 18, 13, 9, 24, 3, 34)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1439291638]
 
-[node name="Control" type="Control" parent="Camera2D" unique_id=1023400182]
+[node name="CoyoteTimer" type="Timer" parent="." unique_id=508436871]
+wait_time = 0.11
+one_shot = true
+
+[node name="JumpBufferTimer" type="Timer" parent="." unique_id=1839516697]
+wait_time = 0.12
+one_shot = true
+
+[node name="Control" type="Control" parent="." unique_id=1023400182]
 z_index = 5
 layout_mode = 3
 anchors_preset = 15
@@ -30,7 +43,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScoreLabel" type="Label" parent="Camera2D/Control" unique_id=1209769556]
+[node name="ScoreLabel" type="Label" parent="Control" unique_id=1209769556]
 material = ExtResource("2_dqkch")
 layout_mode = 1
 anchors_preset = 1
@@ -47,10 +60,7 @@ theme_override_font_sizes/font_size = 31
 text = "0"
 horizontal_alignment = 2
 
-[node name="CoyoteTimer" type="Timer" parent="." unique_id=508436871]
-wait_time = 0.11
-one_shot = true
-
-[node name="JumpBufferTimer" type="Timer" parent="." unique_id=1839516697]
-wait_time = 0.12
-one_shot = true
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=743528882]
+position = Vector2(-1, 2)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_dqkch")
