@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://5sv4s1mill6h"]
+
+[ext_resource type="Material" uid="uid://bm53f6xpsfu8u" path="res://assets/materials/still_noise.tres" id="1_tbwuq"]
+[ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="2_racf3"]
+[ext_resource type="Material" uid="uid://6701xcjqneis" path="res://assets/materials/changing_noise.tres" id="3_7m3ot"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v3hpu"]
+bg_color = Color(0, 0, 0, 0)
+draw_center = false
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 12.0
+expand_margin_top = 5.0
+expand_margin_right = 12.0
+expand_margin_bottom = 5.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_irg28"]
+
+[node name="GameOver" type="Control" unique_id=1642617347]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=2108073503]
+material = ExtResource("1_tbwuq")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -162.5
+offset_top = -94.5
+offset_right = 162.5
+offset_bottom = 2.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -2
+theme_override_fonts/font = ExtResource("2_racf3")
+theme_override_font_sizes/font_size = 41
+text = "Game Over,
+You Won!"
+horizontal_alignment = 1
+
+[node name="Background" type="ColorRect" parent="." unique_id=570626128]
+z_index = -1
+material = ExtResource("3_7m3ot")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayButton" type="Button" parent="." unique_id=988443613]
+material = ExtResource("1_tbwuq")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -92.0
+offset_top = 22.0
+offset_right = 92.0
+offset_bottom = 76.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_racf3")
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_v3hpu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_v3hpu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_irg28")
+text = "Replay"

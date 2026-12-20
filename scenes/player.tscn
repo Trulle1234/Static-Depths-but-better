@@ -6,7 +6,7 @@
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="4_dqkch"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dqkch"]
-radius = 16.0
+radius = 15.0
 height = 38.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1654640467]
@@ -56,6 +56,6 @@ text = "0"
 horizontal_alignment = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=743528882]
-position = Vector2(0, 2)
+position = Vector2(0, 3)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_dqkch")

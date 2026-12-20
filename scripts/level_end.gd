@@ -10,4 +10,4 @@ func _on_body_entered(_body: Node2D) -> void:
 		get_tree().change_scene_to_file(next_path)
 	else:
 		Game.current_level -= 1
-		print("no more levels!") # add win screen here
+		get_tree().change_scene_to_file("uid://5sv4s1mill6h") # game over screen
