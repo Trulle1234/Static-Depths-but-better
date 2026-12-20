@@ -8,6 +8,7 @@
 radius = 11.0
 
 [node name="Shell" type="Area2D" unique_id=1068586588]
+collision_layer = 0
 script = ExtResource("1_6fq18")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2105292036]

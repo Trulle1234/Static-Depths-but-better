@@ -44,7 +44,6 @@ collision_layer = 0
 script = ExtResource("6_excbq")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BottomOfWorld" unique_id=1572391870]
-polygon = PackedVector2Array(741, 381, 1097, 479, 1692, 398, 2383, 392, 2386, 578, -685, 603, -684, 373)
+polygon = PackedVector2Array(741, 381, 1097, 479, 1692, 398, 2383, 392, 2386, 578, -685, 603, -683, 384)
 
-[connection signal="area_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_area_entered"]
 [connection signal="body_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_body_entered"]

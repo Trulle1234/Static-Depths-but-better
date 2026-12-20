@@ -32,25 +32,29 @@ script = ExtResource("1_racf3")
 
 [node name="Label" type="Label" parent="." unique_id=2108073503]
 material = ExtResource("1_tbwuq")
+custom_maximum_size = Vector2(384, 140)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -162.5
-offset_top = -94.5
-offset_right = 162.5
-offset_bottom = 2.5
+offset_left = -170.0
+offset_top = -111.0
+offset_right = 170.0
+offset_bottom = 29.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_constants/line_spacing = -2
+theme_override_constants/line_spacing = -8
 theme_override_fonts/font = ExtResource("2_racf3")
 theme_override_font_sizes/font_size = 41
-text = "Game Over,
-You Won!"
+text = "Game Over!
+You found
+0 shells"
 horizontal_alignment = 1
+autowrap_mode = 3
+text_overrun_behavior = 4
 
 [node name="Background" type="ColorRect" parent="." unique_id=570626128]
 z_index = -1
@@ -71,9 +75,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -92.0
-offset_top = 22.0
+offset_top = 35.0
 offset_right = 92.0
-offset_bottom = 76.0
+offset_bottom = 89.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)

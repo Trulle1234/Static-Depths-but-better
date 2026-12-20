@@ -85,5 +85,4 @@ script = ExtResource("5_3p04p")
 position = Vector2(9, -6)
 polygon = PackedVector2Array(3878, 346, 3880, 607, -701, 607, -694, 412, 1615.8909, 412.00003, 1687, 497, 1785, 496, 2200, 584, 3027, 348)
 
-[connection signal="area_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_area_entered"]
 [connection signal="body_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_body_entered"]

@@ -9,7 +9,7 @@ radius = 16.03122
 
 [node name="LevelEnd" type="Area2D" unique_id=1332000559]
 z_index = 1
-collision_layer = 2
+collision_layer = 0
 script = ExtResource("1_jgevt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1676991340]
