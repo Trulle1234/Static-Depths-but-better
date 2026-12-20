@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://yxo2w75a7lt5" path="res://scripts/shell.gd" id="1_6fq18"]
 [ext_resource type="Texture2D" uid="uid://b8xt06bhj7y82" path="res://assets/textures/shell.png" id="1_bo4bk"]
-[ext_resource type="Material" uid="uid://bm53f6xpsfu8u" path="res://assets/materials/still_noise.tres" id="1_sb42f"]
+[ext_resource type="Material" uid="uid://dpvmmjijjy1xo" path="res://assets/materials/slow_noise.tres" id="2_6fq18"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rgwfr"]
 radius = 11.0
@@ -14,7 +14,7 @@ script = ExtResource("1_6fq18")
 shape = SubResource("CircleShape2D_rgwfr")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=943187486]
-material = ExtResource("1_sb42f")
+material = ExtResource("2_6fq18")
 texture = ExtResource("1_bo4bk")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

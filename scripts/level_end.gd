@@ -2,6 +2,7 @@ extends Area2D
 
 func _on_body_entered(_body: Node2D) -> void:
 	Game.score += Game.level_score
+	Game.level_score = 0
 	Game.current_level += 1
 	await get_tree().process_frame
 	

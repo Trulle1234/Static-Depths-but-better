@@ -17,7 +17,7 @@ var gravity_mult = 0.4
 
 func _ready() -> void:
 	Game.score_changed.connect(update_score_label)
-	score_label.text = str(Game.score)
+	update_score_label()
 
 func _physics_process(delta: float) -> void:
 	var direction = Input.get_axis("left", "right")

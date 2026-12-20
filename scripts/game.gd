@@ -62,3 +62,4 @@ func reset():
 	typed_buffer = ""
 	current_level = 0
 	score = 0
+	level_score = 0
