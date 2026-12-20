@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://5sv4s1mill6h"]
 
+[ext_resource type="Script" uid="uid://snhbp7oueck1" path="res://scripts/game_over.gd" id="1_racf3"]
 [ext_resource type="Material" uid="uid://bm53f6xpsfu8u" path="res://assets/materials/still_noise.tres" id="1_tbwuq"]
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="2_racf3"]
 [ext_resource type="Material" uid="uid://6701xcjqneis" path="res://assets/materials/changing_noise.tres" id="3_7m3ot"]
@@ -27,6 +28,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_racf3")
 
 [node name="Label" type="Label" parent="." unique_id=2108073503]
 material = ExtResource("1_tbwuq")
@@ -60,7 +62,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PlayButton" type="Button" parent="." unique_id=988443613]
+[node name="ReplayButton" type="Button" parent="." unique_id=988443613]
 material = ExtResource("1_tbwuq")
 layout_mode = 1
 anchors_preset = 8
@@ -83,3 +85,5 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_v3hpu")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_v3hpu")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_irg28")
 text = "Replay"
+
+[connection signal="pressed" from="ReplayButton" to="." method="_on_replay_button_pressed"]

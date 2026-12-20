@@ -2,6 +2,7 @@ extends Control
 
 @onready var warning: ColorRect = $Warning
 @onready var play_button: Button = $PlayButton
+@onready var warning_content: VBoxContainer = $Warning/VBoxContainer
 
 const CHANGING_NOISE = preload("uid://6701xcjqneis")
 const STILL_NOISE = preload("uid://bm53f6xpsfu8u")
@@ -21,8 +22,10 @@ func _on_continue_button_pressed() -> void:
 	SLOW_NOISE.set_shader_parameter("on", true)
 
 func _on_exit_button_pressed() -> void:
+	warning_content.hide()
+	await get_tree().process_frame
 	get_tree().quit()
 
 func _on_play_button_pressed() -> void:
-	get_tree().change_scene_to_file("uid://odwxflady45t") # level 1
+	get_tree().change_scene_to_file("res://scenes/levels/level_1.tscn")
 	Game.current_level = 1

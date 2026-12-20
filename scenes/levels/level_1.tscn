@@ -34,7 +34,7 @@ tile_set = ExtResource("4_dga24")
 [node name="Shells" type="Node2D" parent="." unique_id=214672898]
 
 [node name="Shell1" parent="Shells" unique_id=1068586588 instance=ExtResource("7_oc4kc")]
-position = Vector2(910, 390)
+position = Vector2(1108, 424)
 
 [node name="LevelEnd" parent="." unique_id=1332000559 instance=ExtResource("5_qxy0u")]
 position = Vector2(1596, 261)
@@ -44,7 +44,7 @@ collision_layer = 0
 script = ExtResource("6_excbq")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BottomOfWorld" unique_id=1572391870]
-polygon = PackedVector2Array(732, 410, 1097, 479, 1694, 410, 2381, 404, 2386, 578, -685, 603, -686, 412)
+polygon = PackedVector2Array(741, 381, 1097, 479, 1692, 398, 2383, 392, 2386, 578, -685, 603, -684, 373)
 
 [connection signal="area_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_area_entered"]
 [connection signal="body_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_body_entered"]

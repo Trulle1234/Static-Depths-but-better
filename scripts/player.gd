@@ -15,7 +15,8 @@ var speed = 150
 var jump_velocity = -200
 var gravity_mult = 0.4
 
-func _process(_delta: float) -> void:
+func _ready() -> void:
+	Game.score_changed.connect(update_score_label)
 	score_label.text = str(Game.score)
 
 func _physics_process(delta: float) -> void:
@@ -46,3 +47,6 @@ func _physics_process(delta: float) -> void:
 		coyote_time_active = true
 	
 	move_and_slide()
+
+func update_score_label():
+	score_label.text = str(Game.score + Game.level_score)

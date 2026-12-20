@@ -13,6 +13,7 @@ func _input(event: InputEvent) -> void:
 
 func _on_body_entered(_body: Node2D) -> void:
 	await get_tree().process_frame
+	Game.level_score = 0
 	get_tree().paused = true
 	CHANGING_NOISE.set_shader_parameter("fps", 0)
 	SLOW_NOISE.set_shader_parameter("fps", 0)

@@ -104,7 +104,6 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_flqon")
 text = "Play"
 
 [node name="Warning" type="ColorRect" parent="." unique_id=195399668]
-visible = false
 z_index = 99
 layout_mode = 1
 anchors_preset = 15

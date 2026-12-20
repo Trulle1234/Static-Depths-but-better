@@ -59,14 +59,20 @@ position = Vector2(2256, 463)
 [node name="Shell9" parent="Shells" unique_id=888213126 instance=ExtResource("7_ibugp")]
 position = Vector2(2539, 99)
 
-[node name="Shell10" parent="Shells" unique_id=2117052127 instance=ExtResource("7_ibugp")]
-position = Vector2(2157, -62)
-
 [node name="Shell11" parent="Shells" unique_id=280754354 instance=ExtResource("7_ibugp")]
 position = Vector2(2156, -219)
 
 [node name="Shell12" parent="Shells" unique_id=802117946 instance=ExtResource("7_ibugp")]
 position = Vector2(2540, -187)
+
+[node name="Shell13" parent="Shells" unique_id=1149676697 instance=ExtResource("7_ibugp")]
+position = Vector2(2762, 359)
+
+[node name="Shell14" parent="Shells" unique_id=2004542501 instance=ExtResource("7_ibugp")]
+position = Vector2(3147, 164)
+
+[node name="Shell15" parent="Shells" unique_id=1634449704 instance=ExtResource("7_ibugp")]
+position = Vector2(3294, -28)
 
 [node name="LevelEnd" parent="." unique_id=1332000559 instance=ExtResource("6_qpwj6")]
 position = Vector2(2731, -251)
