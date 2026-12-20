@@ -137,6 +137,6 @@ collision_layer = 0
 script = ExtResource("7_f6egh")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BottomOfWorld" unique_id=1911253888]
-polygon = PackedVector2Array(3268, 379, 3278, 1261, -798, 1269, -796, 1003, 31, 1002, 22, 568, 167, 433, 1024, 431, 1183, 383)
+polygon = PackedVector2Array(3268, 379, 3278, 1261, -798, 1269, -796, 1003, 31, 1002, 31, 433, 1024, 431, 1183, 383)
 
 [connection signal="body_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_body_entered"]
