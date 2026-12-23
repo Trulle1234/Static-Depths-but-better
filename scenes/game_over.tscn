@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="2_racf3"]
 [ext_resource type="Material" uid="uid://6701xcjqneis" path="res://assets/materials/changing_noise.tres" id="3_7m3ot"]
 [ext_resource type="AudioStream" uid="uid://cbt8k8sel3b6r" path="res://assets/audio/click.mp3" id="5_7m3ot"]
+[ext_resource type="AudioStream" uid="uid://byojeffwd8qqp" path="res://assets/audio/win_horn_and_bell.mp3" id="6_v3hpu"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v3hpu"]
 bg_color = Color(0, 0, 0, 0)
@@ -91,5 +92,9 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_v3hpu")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_v3hpu")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_irg28")
 text = "Replay"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1805749639]
+stream = ExtResource("6_v3hpu")
+volume_db = -12.0
 
 [connection signal="pressed" from="ReplayButton" to="." method="_on_replay_button_pressed"]
