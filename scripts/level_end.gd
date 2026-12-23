@@ -6,6 +6,8 @@ func _on_body_entered(_body: Node2D) -> void:
 	Game.current_level += 1
 	await get_tree().process_frame
 	
+	AlwaysPlayingAudio.play_horn()
+	
 	var next_path = "res://scenes/levels/level_" + str(Game.current_level) + ".tscn"
 	
 	if ResourceLoader.exists(next_path):

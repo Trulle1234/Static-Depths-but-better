@@ -22,6 +22,7 @@ config/icon="uid://21fq04awb402"
 [autoload]
 
 Game="*uid://br5b0nyh3a102"
+AlwaysPlayingAudio="*uid://d110hmjsdkvst"
 
 [display]
 

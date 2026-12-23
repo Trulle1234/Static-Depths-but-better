@@ -15,7 +15,7 @@ z_index = -1
 material = ExtResource("1_5vn0v")
 offset_left = -690.0
 offset_top = -438.0
-offset_right = 4149.0
+offset_right = 4101.0
 offset_bottom = 712.0
 
 [node name="Player" parent="." unique_id=1654640467 instance=ExtResource("2_ts8eg")]
@@ -37,7 +37,7 @@ tile_set = ExtResource("4_glw47")
 position = Vector2(272, -86)
 
 [node name="Shell2" parent="Shells" unique_id=2115501122 instance=ExtResource("5_4wsov")]
-position = Vector2(612, -131)
+position = Vector2(615, -152)
 
 [node name="Shell3" parent="Shells" unique_id=805601912 instance=ExtResource("5_4wsov")]
 position = Vector2(694, -5)
@@ -54,6 +54,9 @@ position = Vector2(2093, -127)
 [node name="Shell7" parent="Shells" unique_id=1770900580 instance=ExtResource("5_4wsov")]
 position = Vector2(2622, 2)
 
+[node name="Shell8" parent="Shells" unique_id=1031243561 instance=ExtResource("5_4wsov")]
+position = Vector2(700, 168)
+
 [node name="LevelEnd" parent="." unique_id=1332000559 instance=ExtResource("6_qvnao")]
 position = Vector2(3052, -59)
 
@@ -62,6 +65,6 @@ collision_layer = 0
 script = ExtResource("7_hsvsk")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BottomOfWorld" unique_id=1572391870]
-polygon = PackedVector2Array(4158, 583, -685, 603, -686, 401, 454, 397, 458, 265, 4150, 290)
+polygon = PackedVector2Array(4097, 590, -685, 603, -686, 401, 454, 397, 458, 265, 4090, 297)
 
 [connection signal="body_entered" from="BottomOfWorld" to="BottomOfWorld" method="_on_body_entered"]

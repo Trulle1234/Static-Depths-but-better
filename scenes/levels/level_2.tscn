@@ -42,7 +42,7 @@ position = Vector2(900, 102)
 position = Vector2(1392, 39)
 
 [node name="Shell4" parent="Shells" unique_id=2057031368 instance=ExtResource("7_ibugp")]
-position = Vector2(1847, 69)
+position = Vector2(1859, 49)
 
 [node name="Shell5" parent="Shells" unique_id=1730108743 instance=ExtResource("7_ibugp")]
 position = Vector2(2223, 546)

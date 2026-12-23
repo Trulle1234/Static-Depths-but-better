@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d110hmjsdkvst"]
+
+[ext_resource type="Script" uid="uid://bl4m8yakprmp3" path="res://scripts/always_playing_audio.gd" id="1_2626i"]
+[ext_resource type="AudioStream" uid="uid://dg1qlnbxc0aa1" path="res://assets/audio/horn.mp3" id="2_4y3um"]
+[ext_resource type="AudioStream" uid="uid://bs3grncfqb4vx" path="res://assets/audio/big_splash.mp3" id="3_uawdc"]
+
+[node name="AlwaysPlayingAudio" type="Node2D" unique_id=1821225989]
+script = ExtResource("1_2626i")
+
+[node name="HornAudio" type="AudioStreamPlayer" parent="." unique_id=643065744]
+stream = ExtResource("2_4y3um")
+volume_db = -20.0
+
+[node name="DeathAudio" type="AudioStreamPlayer" parent="." unique_id=574630306]
+stream = ExtResource("3_uawdc")
+volume_db = -11.0

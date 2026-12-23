@@ -4,6 +4,7 @@
 [ext_resource type="Material" uid="uid://6701xcjqneis" path="res://assets/materials/changing_noise.tres" id="1_l6cm7"]
 [ext_resource type="Script" uid="uid://llbwbb6k3a47" path="res://scripts/main_menu.gd" id="1_wu84c"]
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="2_bqqt6"]
+[ext_resource type="AudioStream" uid="uid://cbt8k8sel3b6r" path="res://assets/audio/click.mp3" id="5_8ln24"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oa1go"]
 bg_color = Color(0, 0, 0, 0)
@@ -93,6 +94,7 @@ offset_right = 62.0
 offset_bottom = 51.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_sounds/pressed_sound = ExtResource("5_8ln24")
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
@@ -144,6 +146,7 @@ to flashing lights!"
 
 [node name="ContinueButton" type="Button" parent="Warning/VBoxContainer" unique_id=1031855819]
 layout_mode = 2
+theme_override_sounds/pressed_sound = ExtResource("5_8ln24")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
@@ -157,6 +160,7 @@ text = "I understand & wish  to continue"
 
 [node name="ExitButton" type="Button" parent="Warning/VBoxContainer" unique_id=1976038403]
 layout_mode = 2
+theme_override_sounds/pressed_sound = ExtResource("5_8ln24")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
