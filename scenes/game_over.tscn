@@ -96,5 +96,6 @@ text = "Replay"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1805749639]
 stream = ExtResource("6_v3hpu")
 volume_db = -12.0
+bus = &"SFX"
 
 [connection signal="pressed" from="ReplayButton" to="." method="_on_replay_button_pressed"]

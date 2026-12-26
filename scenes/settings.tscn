@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b3gg8lij4ba50"]
 
 [ext_resource type="FontFile" uid="uid://c1x0dgmpdu16h" path="res://assets/GoblinOne-Regular.ttf" id="1_5p8wc"]
+[ext_resource type="Script" uid="uid://wdmvgy0uy4yy" path="res://scripts/settings.gd" id="1_6wm04"]
 [ext_resource type="AudioStream" uid="uid://cbt8k8sel3b6r" path="res://assets/audio/click.mp3" id="1_r6d6q"]
 
 [sub_resource type="Gradient" id="Gradient_5p8wc"]
@@ -87,6 +88,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_6wm04")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1014351370]
 z_index = -1
@@ -159,6 +161,7 @@ text = "Noise speed"
 [node name="HSlider" type="HSlider" parent="VBoxContainer/Graphics/NoiseSpeed" unique_id=1182160474]
 layout_mode = 2
 size_flags_horizontal = 3
+min_value = 5.0
 max_value = 55.0
 value = 45.0
 
@@ -187,47 +190,58 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_ms3jd")
 text = "Audio"
 horizontal_alignment = 1
 
-[node name="Master volume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=1941299923]
+[node name="MasterVolume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=1941299923]
 layout_mode = 2
 theme_override_constants/separation = 38
 
-[node name="Label" type="Label" parent="VBoxContainer/Audio/Master volume" unique_id=132330047]
+[node name="Label" type="Label" parent="VBoxContainer/Audio/MasterVolume" unique_id=132330047]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Master volume"
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/Master volume" unique_id=995194249]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/MasterVolume" unique_id=995194249]
 layout_mode = 2
 size_flags_horizontal = 3
-max_value = 150.0
-value = 100.0
+max_value = 1.5
+step = 0.04
+value = 1.0
 
-[node name="SFX volume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=131453989]
+[node name="SFXVolume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=131453989]
 layout_mode = 2
 theme_override_constants/separation = 52
 
-[node name="Label" type="Label" parent="VBoxContainer/Audio/SFX volume" unique_id=1750186200]
+[node name="Label" type="Label" parent="VBoxContainer/Audio/SFXVolume" unique_id=1750186200]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "SFX"
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/SFX volume" unique_id=554635919]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/SFXVolume" unique_id=554635919]
 layout_mode = 2
 size_flags_horizontal = 3
-max_value = 150.0
-value = 100.0
+max_value = 1.5
+step = 0.04
+value = 1.0
 
-[node name="Ambiance volume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=2097086243]
+[node name="AmbianceVolume" type="HBoxContainer" parent="VBoxContainer/Audio" unique_id=2097086243]
 layout_mode = 2
 theme_override_constants/separation = 53
 
-[node name="Label" type="Label" parent="VBoxContainer/Audio/Ambiance volume" unique_id=1932564388]
+[node name="Label" type="Label" parent="VBoxContainer/Audio/AmbianceVolume" unique_id=1932564388]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Ambiance"
 
-[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/Ambiance volume" unique_id=31514114]
+[node name="HSlider" type="HSlider" parent="VBoxContainer/Audio/AmbianceVolume" unique_id=31514114]
 layout_mode = 2
 size_flags_horizontal = 3
-max_value = 150.0
-value = 100.0
+max_value = 1.5
+step = 0.04
+value = 1.0
+
+[connection signal="toggled" from="VBoxContainer/Graphics/Fulscreen/CheckButton" to="." method="_on_fullscreen_button_toggled"]
+[connection signal="toggled" from="VBoxContainer/Graphics/ColorNoise/CheckButton" to="." method="_on_color_noise_button_toggled"]
+[connection signal="value_changed" from="VBoxContainer/Graphics/NoiseSpeed/HSlider" to="." method="_on_noise_speed_slider_value_changed"]
+[connection signal="toggled" from="VBoxContainer/Graphics/VSync/CheckButton" to="." method="_on_vsync_button_toggled"]
+[connection signal="value_changed" from="VBoxContainer/Audio/MasterVolume/HSlider" to="." method="_on_master_volume_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/Audio/SFXVolume/HSlider" to="." method="_on_sfx_volume_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/Audio/AmbianceVolume/HSlider" to="." method="_on_ambiance_volume_slider_value_changed"]

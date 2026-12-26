@@ -19,6 +19,11 @@ boot_splash/use_filter=false
 boot_splash/image="uid://b4oji0ct3hivr"
 config/icon="uid://21fq04awb402"
 
+[audio]
+
+buses/default_bus_layout="uid://cldef7kk6dmv1"
+buses/gui_theme_bus=&"SFX"
+
 [autoload]
 
 Game="*uid://br5b0nyh3a102"

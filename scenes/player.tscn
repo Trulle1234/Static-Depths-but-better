@@ -67,13 +67,16 @@ shape = SubResource("CapsuleShape2D_dqkch")
 stream = ExtResource("5_qlg0r")
 volume_db = 5.0
 pitch_scale = 0.9
+bus = &"SFX"
 
 [node name="AmbianceAudio" type="AudioStreamPlayer2D" parent="." unique_id=973824927]
 stream = ExtResource("6_tuyoq")
 volume_db = -24.0
 pitch_scale = 4.0
 autoplay = true
+bus = &"Ambiance"
 
 [node name="LandingAudio" type="AudioStreamPlayer2D" parent="." unique_id=1534447324]
 stream = ExtResource("7_fjrip")
 volume_db = 1.0
+bus = &"SFX"

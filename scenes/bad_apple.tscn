@@ -54,8 +54,9 @@ offset_bottom = 148.35199
 grow_horizontal = 2
 grow_vertical = 2
 stream = ExtResource("4_7gwjg")
-volume_db = -7.9999995
+volume_db = -7.999999
 autoplay = true
+bus = &"Ambiance"
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1086953906]
 z_index = -1

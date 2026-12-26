@@ -10,7 +10,9 @@ script = ExtResource("1_2626i")
 [node name="HornAudio" type="AudioStreamPlayer" parent="." unique_id=643065744]
 stream = ExtResource("2_4y3um")
 volume_db = -20.0
+bus = &"SFX"
 
 [node name="DeathAudio" type="AudioStreamPlayer" parent="." unique_id=574630306]
 stream = ExtResource("3_uawdc")
 volume_db = -11.0
+bus = &"SFX"
